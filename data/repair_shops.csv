@@ -1,0 +1,7 @@
+shop_id,name,rating,verified,complaints
+SHOP-001,AutoFix Pros,4.7,True,
+SHOP-002,QuickBody Repairs,3.9,True,
+SHOP-003,Precision Auto Works,4.5,True,
+SHOP-004,Metro Collision Center,4.2,True,1 minor billing dispute 2024
+SHOP-005,Budget Body Shop,3.1,True,2 disputes 2025
+SHOP-999,Elite Auto Restoration,2.1,False,multiple fraud reports 2025; inflated estimates

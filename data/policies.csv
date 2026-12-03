@@ -1,0 +1,11 @@
+policy_id,policyholder_id,coverage_type,deductible,coverage_limit,vehicle,start_date
+POL-001,PH-100,comprehensive,500,25000,2019 Toyota Camry,2023-01-15
+POL-002,PH-200,collision,1000,15000,2020 Honda Civic,2022-06-01
+POL-003,PH-300,comprehensive,250,50000,2021 BMW X5,2024-03-10
+POL-004,PH-400,liability-only,750,10000,2018 Ford Focus,2021-11-22
+POL-005,PH-500,comprehensive,500,30000,2022 Subaru Outback,2023-09-05
+POL-006,PH-600,collision,1000,20000,2020 Mazda CX-5,2022-02-14
+POL-007,PH-700,comprehensive,500,35000,2023 Tesla Model 3,2024-01-20
+POL-008,PH-800,collision,750,18000,2019 Hyundai Elantra,2022-08-30
+POL-009,PH-900,comprehensive,250,45000,2021 Audi Q5,2023-05-11
+POL-010,PH-999,liability-only,1000,12000,2017 Nissan Altima,2020-07-04
